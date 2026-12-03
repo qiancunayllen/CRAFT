@@ -1,0 +1,49 @@
+# Model and checkpoint files
+*.pt
+*.pth
+*.npz
+outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+nohup.out
+*.console
+
+# IDE
+.idea/
+.vscode/
+
+# macOS metadata
+.DS_Store
+.DS_Store?
+._*
+.AppleDouble
+.LSOverride
+Icon
+.Spotlight-V100
+.Trashes
+.fseventsd
+.DocumentRevisions-V100
+.TemporaryItems
+.VolumeIcon.icns
+
+# Windows NTFS metadata
+*.Zone.Identifier
+*:Zone.Identifier
+
+# Project runtime cache
+log/
+logs/
+*.npy
+exp/
+
+# Environment variables
+.env
+
+# Concept-generation outputs (not released)
+attrs_gen/out/
+*.jsonl

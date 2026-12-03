@@ -1,0 +1,22 @@
+# Python 3.8
+#
+# Install with:
+#   pip install -r requirements.txt
+
+
+torch
+torchvision
+timm
+ftfy
+regex
+numpy
+pandas
+scipy
+tqdm
+python-dotenv
+Pillow
+git+https://github.com/openai/CLIP.git
+
+# Concept-matrix generation (attrs_gen/)
+openai>=1.0
+inflect
