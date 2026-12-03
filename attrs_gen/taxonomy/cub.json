@@ -1,0 +1,335 @@
+{
+  "_comment": "Taxonomy for intra-class attribute deduplication on CUB-200-2011. Inject the relevant subsections into the LLM prompt. Designed for ~15-25 canonical attributes per class, ~5-8 activations per image.",
+  "part_equivalences": {
+    "dorsal": [
+      "back",
+      "upperparts",
+      "mantle",
+      "scapulars",
+      "upperwing coverts",
+      "wing root",
+      "dorsal surface",
+      "shoulder"
+    ],
+    "ventral": [
+      "belly",
+      "underparts",
+      "ventral",
+      "lower body"
+    ],
+    "breast": [
+      "breast",
+      "chest",
+      "upper underparts"
+    ],
+    "throat": [
+      "throat",
+      "chin",
+      "foreneck"
+    ],
+    "head": [
+      "head",
+      "crown",
+      "cap",
+      "top of head",
+      "forehead",
+      "nape"
+    ],
+    "face": [
+      "face",
+      "cheek",
+      "auriculars",
+      "ear coverts",
+      "lores"
+    ],
+    "bill": [
+      "bill",
+      "beak",
+      "mandible"
+    ],
+    "wing": [
+      "wing",
+      "flight feathers",
+      "primaries",
+      "secondaries",
+      "remiges"
+    ],
+    "tail": [
+      "tail",
+      "rectrices",
+      "tail feathers"
+    ],
+    "leg": [
+      "leg",
+      "tarsus",
+      "foot",
+      "tarsi",
+      "feet"
+    ],
+    "eye": [
+      "eye",
+      "iris"
+    ],
+    "body": [
+      "body",
+      "overall plumage",
+      "general coloration",
+      "plumage"
+    ]
+  },
+  "sub_region_rules": {
+    "absorb_into_parent_when_same_value": [
+      [
+        "wing covert",
+        "back"
+      ],
+      [
+        "upperwing",
+        "back"
+      ],
+      [
+        "shoulder",
+        "back"
+      ],
+      [
+        "shoulder",
+        "wing"
+      ],
+      [
+        "lower belly",
+        "belly"
+      ],
+      [
+        "upper breast",
+        "breast"
+      ],
+      [
+        "nape",
+        "head"
+      ]
+    ],
+    "always_keep_separate_from_parent": [
+      "beak tip",
+      "crown stripe",
+      "eye stripe",
+      "throat stripe",
+      "supercilium",
+      "wing bar",
+      "wing patch",
+      "eye ring",
+      "malar stripe",
+      "breast band",
+      "any sub-region whose described value contrasts with the parent region"
+    ]
+  },
+  "color_families": {
+    "brown": [
+      "brown",
+      "dark brown",
+      "chocolate",
+      "rich brown",
+      "deep brown",
+      "earth brown"
+    ],
+    "rufous": [
+      "rufous",
+      "reddish-brown",
+      "rust",
+      "chestnut",
+      "cinnamon"
+    ],
+    "buff": [
+      "buff",
+      "tan",
+      "pale tan",
+      "creamy",
+      "beige",
+      "pale brown"
+    ],
+    "gray": [
+      "gray",
+      "grey",
+      "slate",
+      "slate gray",
+      "ash gray",
+      "dark gray",
+      "silver"
+    ],
+    "olive": [
+      "olive",
+      "olive-green",
+      "olive-brown"
+    ],
+    "yellow": [
+      "yellow",
+      "pale yellow",
+      "bright yellow",
+      "lemon yellow",
+      "golden"
+    ],
+    "orange": [
+      "orange",
+      "burnt orange",
+      "deep orange"
+    ],
+    "red": [
+      "red",
+      "crimson",
+      "scarlet",
+      "deep red"
+    ],
+    "black": [
+      "black",
+      "jet black",
+      "blackish",
+      "very dark"
+    ],
+    "white": [
+      "white",
+      "off-white",
+      "creamy white"
+    ],
+    "blue": [
+      "blue",
+      "steel blue",
+      "slate blue",
+      "navy",
+      "azure"
+    ],
+    "green": [
+      "green",
+      "dark green",
+      "emerald",
+      "forest green"
+    ],
+    "purple": [
+      "purple",
+      "violet",
+      "lavender"
+    ],
+    "pink": [
+      "pink",
+      "rose",
+      "salmon"
+    ]
+  },
+  "shape_synonyms": [
+    [
+      "hooked",
+      "decurved",
+      "curved-down",
+      "down-curved"
+    ],
+    [
+      "straight",
+      "chisel-shaped",
+      "linear"
+    ],
+    [
+      "pointed",
+      "sharp",
+      "tapered",
+      "acute"
+    ],
+    [
+      "rounded",
+      "blunt",
+      "rounded-tip"
+    ],
+    [
+      "long",
+      "elongated",
+      "extended"
+    ],
+    [
+      "short",
+      "stubby",
+      "compact"
+    ],
+    [
+      "thick",
+      "stout",
+      "heavy",
+      "robust"
+    ],
+    [
+      "thin",
+      "slender",
+      "narrow"
+    ],
+    [
+      "forked",
+      "deeply forked"
+    ],
+    [
+      "notched",
+      "slightly forked"
+    ]
+  ],
+  "shape_opposites": [
+    [
+      "hooked",
+      "straight"
+    ],
+    [
+      "pointed",
+      "rounded"
+    ],
+    [
+      "long",
+      "short"
+    ],
+    [
+      "thick",
+      "thin"
+    ],
+    [
+      "forked",
+      "rounded"
+    ]
+  ],
+  "pattern_synonyms": [
+    [
+      "streaked",
+      "striped",
+      "lined"
+    ],
+    [
+      "spotted",
+      "speckled",
+      "dotted"
+    ],
+    [
+      "barred",
+      "banded"
+    ],
+    [
+      "mottled",
+      "blotched"
+    ],
+    [
+      "uniform",
+      "plain",
+      "solid",
+      "unmarked"
+    ]
+  ],
+  "pattern_opposites": [
+    [
+      "streaked",
+      "plain"
+    ],
+    [
+      "barred",
+      "uniform"
+    ],
+    [
+      "spotted",
+      "solid"
+    ],
+    [
+      "mottled",
+      "uniform"
+    ]
+  ]
+}
